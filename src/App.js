@@ -1,5 +1,6 @@
 import Homepage from "./components/Homepage";
 import AboutMe from "./components/AboutMe";
+import Contact from "./components/Contact";
 import { Routes, Route, Link } from "react-router-dom";
 
 function App() {
