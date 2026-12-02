@@ -13,10 +13,14 @@ function App() {
         <Link to="/about-me" className="nav-item">
           About Me
         </Link>
+        <Link to="/contact" className="nav-item">
+          Contact
+        </Link>
       </nav>
       <Routes>
         <Route path="/" element={<Homepage />} />
         <Route path="/about-me" element={<AboutMe />} />
+        <Route path="/contact" element={<Contact />}></Route>
       </Routes>
     </div>
   );
